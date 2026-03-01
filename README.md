@@ -1,5 +1,8 @@
 # Java 图书馆管理系统（控制台版）
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=Java&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)
+
+
 学习 Java 面向对象编程时，最经典的练手项目之一就是图书馆管理系统。本项目用纯 Java 实现了一个控制台交互的图书管理程序，通过接口、继承、多态等 OOP 特性设计了完整的用户角色和操作体系——管理员可以增删查看图书，普通用户可以查找、借阅和归还图书。
 
 ## 痛点与目的
