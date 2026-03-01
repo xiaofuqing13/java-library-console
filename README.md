@@ -98,6 +98,6 @@ src/
 - Java（纯控制台应用）
 - 面向对象设计（接口、继承、多态）
 
-## License
+## 许可证
 
-MIT License
+MIT 许可证
